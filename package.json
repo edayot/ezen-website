@@ -10,12 +10,12 @@
     "prettier": "prettier --write ."
   },
   "dependencies": {
-    "@firebase/firestore": "^4.7.0",
+    "@firebase/firestore": "^4.10.0",
     "@formatjs/intl-localematcher": "^0.5.4",
     "@hugocxl/react-to-image": "^0.0.9",
     "@nextui-org/react": "^2.4.6",
     "@tailwindcss/forms": "^0.5.7",
-    "firebase": "^10.13.0",
+    "firebase": "^12.8.0",
     "formatjs": "^0.1.1",
     "framer-motion": "^11.3.30",
     "json5": "^2.2.3",
